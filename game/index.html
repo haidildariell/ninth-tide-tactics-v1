@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Tide — Reef Tactics</title>
+<style>
+  html,body{margin:0;padding:0;background:#04121e;height:100%;overflow:hidden;
+    font-family:"Trebuchet MS","Segoe UI",Verdana,sans-serif;}
+  #wrap{display:flex;align-items:center;justify-content:center;height:100vh;
+    background:radial-gradient(1200px 700px at 50% 30%,#0a2c42 0%,#04121e 70%);}
+  canvas{display:block;box-shadow:0 18px 60px rgba(0,0,0,.65),0 0 0 2px #16425e;border-radius:6px;
+    max-width:100vw;max-height:100vh;cursor:pointer;}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="cv" width="1280" height="720"></canvas></div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
